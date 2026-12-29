@@ -26,8 +26,7 @@ Essentials.
 | [EasyScreenplay](https://github.com/clmpnn/EasyScreenplay) | Formats a film script while you type, even offline | [Open it](https://clmpnn.github.io/EasyScreenplay/) |
 | [LearneCN](https://github.com/clmpnn/LearneCN) | A study site for Mandarin | [Open it](https://clmpnn.github.io/LearneCN/) |
 
-I decide what each project does and how it should behave, and I test it. An
-AI assistant helps me turn that into code.
+I decide what each project does and how it should behave, and I test it.
 
 ## What I work with
 
