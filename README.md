@@ -4,8 +4,8 @@ I finished my computer science degree in July 2026 at Western Governors
 University. I like finding out why something breaks, and writing it down
 so clearly that the next person can fix it.
 
-I'm looking for my first job in IT support or software testing. I'm certified in ITIL 4 Foundation and Linux
-Essentials.
+I'm looking for my first job in IT support, application support or software
+testing. I'm certified in ITIL 4 Foundation and Linux Essentials.
 
 ## If you have two minutes
 
