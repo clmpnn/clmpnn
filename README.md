@@ -1,48 +1,50 @@
-# Hi, I'm Claudia
+# Claudia Peranginangin
 
-I finished my computer science degree in July 2026 at Western Governors
-University. I like finding out why something breaks, and writing it down
-so clearly that the next person can fix it.
+I find out why something breaks, fix it, and document it so the next person can solve it faster.
 
-I'm looking for my first job in IT support, application support or software
-testing. I'm certified in ITIL 4 Foundation and Linux Essentials.
+Computer science graduate (WGU, July 2026), certified in ITIL 4 Foundation and Linux Essentials.
+**Open to entry-level roles in IT support, application support and software testing.**
 
-## If you have two minutes
+## Start here: two minutes
 
-- [Help pages](https://clmpnn.github.io/LiftLog/troubleshooting.html)
-  sorted by the message a person sees on the screen
-- [Seven bug reports](https://github.com/clmpnn/receipts/tree/main/qa/bug-reports)
-  about my own tax app, each with a test that notices if the bug comes back
-- [A test plan](https://github.com/clmpnn/receipts/blob/main/TESTPLAN.md)
-  that links every requirement to its tests
+| Open this | What it shows |
+| --- | --- |
+| [Troubleshooting guide](https://clmpnn.github.io/LiftLog/troubleshooting.html) | Support writing. Every entry starts with the exact message on the screen. |
+| [Seven defect reports](https://github.com/clmpnn/receipts/tree/main/qa/bug-reports) | Ticket quality. Steps, severity, root cause, and the test that proves the fix. |
+| [Test plan](https://github.com/clmpnn/receipts/blob/main/TESTPLAN.md) | Traceability. 15 requirements linked to 93 automated tests. |
 
-## My projects
+## Projects
 
 <p>
-  <a href="https://liftlog-fawn.vercel.app"><img src="https://raw.githubusercontent.com/clmpnn/LiftLog/main/app/static/preview.png" width="32%" alt="Lift Log: one workout open at a time. Opens the demo, no sign-up."></a>
+  <a href="https://liftlog-fawn.vercel.app"><img src="https://raw.githubusercontent.com/clmpnn/LiftLog/main/app/static/preview.png" width="32%" alt="LiftLog: one workout open at a time. Opens the demo, no sign-up."></a>
   <a href="https://application-tracker-five-swart.vercel.app"><img src="https://raw.githubusercontent.com/clmpnn/ApplicationTracker/main/app/static/preview.png" width="32%" alt="Application Tracker: remembers exactly what you sent. Opens the demo, no sign-up."></a>
-  <a href="https://receipts-sigma-five.vercel.app"><img src="https://raw.githubusercontent.com/clmpnn/receipts/main/preview.png" width="32%" alt="Singapore GST Ledger: finds the tax inside a receipt. 15 requirements, 93 automated tests, 7 bug reports."></a>
+  <a href="https://receipts-sigma-five.vercel.app"><img src="https://raw.githubusercontent.com/clmpnn/receipts/main/preview.png" width="32%" alt="GST Ledger: finds the tax inside a receipt. 15 requirements, 93 automated tests, 7 defect reports."></a>
 </p>
 
-| Project | What it is | Look around |
-| --- | --- | --- |
-| [LiftLog](https://github.com/clmpnn/LiftLog) | A workout log with accounts and [help pages](https://clmpnn.github.io/LiftLog/) | [Try the demo](https://liftlog-fawn.vercel.app), no sign-up |
-| [Application Tracker](https://github.com/clmpnn/ApplicationTracker) | Remembers what you sent to each employer, with [help pages](https://clmpnn.github.io/ApplicationTracker/) | [Try the demo](https://application-tracker-five-swart.vercel.app), no sign-up |
-| [GST Ledger](https://github.com/clmpnn/receipts) | Finds the tax inside a price, and is tested like a real product | [Open it](https://receipts-sigma-five.vercel.app) |
-| [EasyScreenplay](https://github.com/clmpnn/EasyScreenplay) | Formats a film script while you type, even offline | [Open it](https://clmpnn.github.io/EasyScreenplay/) |
-| [LearneCN](https://github.com/clmpnn/LearneCN) | A study site for Mandarin | [Open it](https://clmpnn.github.io/LearneCN/) |
-| [LearneJP](https://github.com/clmpnn/LearneJP) | A study site for Japanese | [Open it](https://clmpnn.github.io/LearneJP/) |
+| Project | Problem | How | Result |
+| --- | --- | --- | --- |
+| [LiftLog](https://github.com/clmpnn/LiftLog) · [demo](https://liftlog-fawn.vercel.app) · [docs](https://clmpnn.github.io/LiftLog/) | Two taps must never open two workouts | FastAPI, PostgreSQL partial unique index | 412 tests, safe when two requests race |
+| [Application Tracker](https://github.com/clmpnn/ApplicationTracker) · [demo](https://application-tracker-five-swart.vercel.app) · [docs](https://clmpnn.github.io/ApplicationTracker/) | Knowing exactly what each employer received | FastAPI, PostgreSQL trigger | 397 tests, sent data cannot change |
+| [GST Ledger](https://github.com/clmpnn/receipts) · [live](https://receipts-sigma-five.vercel.app) | Finding the sales tax inside a receipt | FastAPI, PostgreSQL, Playwright | 93 tests, exact to the cent, 8 of 8 planted errors caught |
+| [LearneCN](https://github.com/clmpnn/LearneCN) · [live](https://clmpnn.github.io/LearneCN/) | Studying Mandarin without an account or internet | JavaScript, Python, PowerShell | 344,567 questions validated, accessibility findings from 170 to 0 |
+| [EasyScreenplay](https://github.com/clmpnn/EasyScreenplay) · [live](https://clmpnn.github.io/EasyScreenplay/) | Formatting a script while you type | JavaScript, offline first | 61 browser checks before every release |
+| [LearneJP](https://github.com/clmpnn/LearneJP) · [live](https://clmpnn.github.io/LearneJP/) | Reading Japanese, which has no spaces | A sentence parser in JavaScript | 4,664 questions checked before every release |
 
-I decide what each project does and how it should behave, and I test it.
-On the first three, GitHub runs more than 900 automated tests with every change.
+## How I build
 
-## What I work with
+I set the requirements, make the design decisions, and test and release each app.
+An AI assistant helps me write the code. 902 automated tests check every change
+to the first three projects.
 
-- **Support:** Windows 11, macOS, Linux, Android, Microsoft 365, PC hardware,
-  Wi-Fi, TCP/IP, DNS, DHCP, VPN
-- **Testing and web apps:** Python, pytest, Playwright, SQL, PostgreSQL,
-  JavaScript, PowerShell, Bash, Git, GitHub Actions
+## Tools
+
+- **Support:** Windows 11, macOS, Linux, Android, Microsoft 365, PC hardware, Wi-Fi, TCP/IP, DNS, DHCP, VPN
+- **Service management:** ITIL 4 (incidents, service requests, problems, changes)
+- **Applications:** Python, FastAPI, SQL, PostgreSQL, JavaScript, PowerShell, Bash, Docker, Git, GitHub Actions
+- **Testing:** pytest, Playwright, manual test cases, regression and API testing
+
+WGU Excellence Award for a quality assurance plan, May 2026.
 
 ## Contact
 
-The best way to reach me is a message on [LinkedIn](https://www.linkedin.com/in/clmpnn).
+The fastest way to reach me is a message on [LinkedIn](https://www.linkedin.com/in/clmpnn).
