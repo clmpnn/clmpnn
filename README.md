@@ -33,7 +33,7 @@ Computer science graduate (WGU, July 2026), certified in ITIL 4 Foundation and L
 ## How I build
 
 I set the requirements, make the design decisions, and test and release each app.
-An AI assistant helps me write the code. 902 automated tests check every change
+902 automated tests check every change
 to the first three projects.
 
 ## Tools
